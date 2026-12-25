@@ -74,9 +74,7 @@ The statements use only Lean's core library. None of them mentions anything defi
 | `c ≥ 8` | `lean-c2plus/` | `proofs/proof-c-ge-8.pdf`. The Lean proof follows it and uses its tables. |
 | `c = 2, …, 7` | `lean-c2plus/` | None. The Lean proof is the only proof here. |
 
-Both PDFs are written in Turkish, with the theorems stated in English. One thing in them needs a note:
-
-- They refer to data files and a script `check.py`. Those files are not included here. The Lean projects contain their own copy of the data they need, and the Lean kernel checks it.
+Both PDFs refer to data files and a script `check.py`. Those files are not included here. The Lean projects contain their own copy of the data they need, and the Lean kernel checks it.
 
 The Lean proof for `c = 2, …, 7` does not follow a hand proof. For large `n` it reuses the induction of the `c ≥ 8` proof, with one extra step and 108 new joining patterns (`GO.lean`, `JoinsGO.lean`). For `n ≤ 455` it uses explicit orderings (`SmallData2–7.lean`). The 42 small cases with no ordering are settled by a complete search run in the Lean kernel; the search is proved to miss nothing (`SmallSearch.lean`, `SmallImp.lean`).
 
@@ -143,8 +141,8 @@ According to `proofs/proof-c1.pdf` (section 7), the parity rule described in the
 
 ```
 README.md, LICENSE, .gitignore
-proofs/proof-c1.pdf          hand proof, c = 1, n ≥ 20 (Turkish)
-proofs/proof-c-ge-8.pdf      hand proof, c ≥ 8 (Turkish)
+proofs/proof-c1.pdf          hand proof, c = 1, n ≥ 20
+proofs/proof-c-ge-8.pdf      hand proof, c ≥ 8
 lean-c1/                     Lean project for c = 1   (library K2)
 lean-c2plus/                 Lean project for c ≥ 2   (library K2C)
 lean-c2plus/data/            inputs of two generators
