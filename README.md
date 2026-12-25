@@ -1,6 +1,6 @@
 # Neighbour sums of the form k² + c
 
-**Author:** Ahmet Ertürk
+**Author:** Ahmet Ertürk, with Claude (Anthropic). **Contact:** ahmet.erturk@ug.bilkent.edu.tr
 
 > Not peer reviewed. We do not know whether the result is new. The proofs and Lean code were produced largely with Claude (Anthropic); I chose the problem and directed the work.
 
