@@ -1,0 +1,6 @@
+name = "k2c"
+version = "1.0.0"
+defaultTargets = ["K2C"]
+
+[[lean_lib]]
+name = "K2C"
