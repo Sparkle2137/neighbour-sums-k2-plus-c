@@ -1,5 +1,7 @@
 # Neighbour sums of the form k² + c
 
+**Author:** Ahmet Ertürk
+
 > Not peer reviewed. We do not know whether the result is new. The proofs and Lean code were produced largely with Claude (Anthropic); I chose the problem and directed the work.
 
 For a fixed integer `c`, can the numbers `1, 2, …, n` be put in a row so that every two neighbours add up to `k² + c` for some natural number `k`? (`k = 0` is allowed.)
@@ -72,10 +74,9 @@ The statements use only Lean's core library. None of them mentions anything defi
 | `c ≥ 8` | `lean-c2plus/` | `proofs/proof-c-ge-8.pdf`. The Lean proof follows it and uses its tables. |
 | `c = 2, …, 7` | `lean-c2plus/` | None. The Lean proof is the only proof here. |
 
-Both PDFs are written in Turkish, with the theorems stated in English. Two things in them need a note:
+Both PDFs are written in Turkish, with the theorems stated in English. One thing in them needs a note:
 
 - They refer to data files and a script `check.py`. Those files are not included here. The Lean projects contain their own copy of the data they need, and the Lean kernel checks it.
-- They were written before the Lean work was finished. `proof-c-ge-8.pdf` says that it has not been translated into Lean; it has been since then (`lean-c2plus/`).
 
 The Lean proof for `c = 2, …, 7` does not follow a hand proof. For large `n` it reuses the induction of the `c ≥ 8` proof, with one extra step and 108 new joining patterns (`GO.lean`, `JoinsGO.lean`). For `n ≤ 455` it uses explicit orderings (`SmallData2–7.lean`). The 42 small cases with no ordering are settled by a complete search run in the Lean kernel; the search is proved to miss nothing (`SmallSearch.lean`, `SmallImp.lean`).
 
